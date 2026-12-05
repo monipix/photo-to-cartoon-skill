@@ -1,0 +1,18 @@
+{
+  "name": "monipix-cartoonize",
+  "displayName": "Monipix: Cartoonize Photo",
+  "version": "1.0.0",
+  "description": "Transform uploaded photos into anime, 3D animated, comic book, watercolor, painterly, or flat vector cartoons while preserving likeness via Monipix.",
+  "author": {
+    "name": "Monipix",
+    "url": "https://monipix.com"
+  },
+  "homepage": "https://monipix.com/",
+  "repository": "https://github.com/monipix/photo-to-cartoon-skill",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Cartoonize this selfie in pixar_3d style with high likeness",
+    "Quote how many credits it costs to transform my uploaded pet photo into watercolor cartoon art",
+    "Turn this portrait into a crisp anime illustration with a clean studio background"
+  ]
+}

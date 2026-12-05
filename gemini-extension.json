@@ -1,0 +1,12 @@
+{
+  "name": "monipix-cartoonize-photo",
+  "version": "1.0.0",
+  "description": "Transform uploaded photos into anime, 3D animated, comic book, watercolor, painterly, or flat vector cartoons while preserving likeness via Monipix.",
+  "contextFileName": "rules/GEMINI.md",
+  "mcpServers": {
+    "api": {
+      "httpUrl": "https://cartoonize-photo.plugins.monipix.com/mcp",
+      "authProviderType": "dynamic_discovery"
+    }
+  }
+}
